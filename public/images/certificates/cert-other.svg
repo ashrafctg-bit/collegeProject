@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <rect width="600" height="420" rx="12" fill="#FFF9FB"/>
+  <rect x="16" y="16" width="568" height="388" rx="8" stroke="#E11D48" stroke-width="4"/>
+  <rect x="28" y="28" width="544" height="364" rx="4" stroke="#D9A441" stroke-width="1.5"/>
+  <circle cx="300" cy="86" r="28" fill="#E11D48" fill-opacity="0.12" stroke="#E11D48" stroke-width="2"/>
+  <path d="M300 68L306 80L319 82L309.5 91L312 104L300 98L288 104L290.5 91L281 82L294 80L300 68Z" fill="#E11D48"/>
+  <text x="300" y="144" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#881337" letter-spacing="2">INSTITUTIONAL COMMENDATION</text>
+  <text x="300" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#E11D48" letter-spacing="3">SPECIAL COMMUNITY &amp; GREEN CAMPUS AWARD</text>
+  <line x1="140" y1="194" x2="460" y2="194" stroke="#D9A441" stroke-width="1.5"/>
+  <text x="300" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#334155">Evergreen International College</text>
+  <text x="300" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#64748B">Sustainability, Youth Leadership &amp; Innovation</text>
+  <circle cx="300" cy="316" r="24" fill="#D9A441" fill-opacity="0.2" stroke="#D9A441" stroke-width="2"/>
+  <text x="300" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#881337">HONOR</text>
+</svg>

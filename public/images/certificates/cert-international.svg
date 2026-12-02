@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <rect width="600" height="420" rx="12" fill="#FDFBF7"/>
+  <rect x="16" y="16" width="568" height="388" rx="8" stroke="#7650D8" stroke-width="4"/>
+  <rect x="28" y="28" width="544" height="364" rx="4" stroke="#D9A441" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="300" cy="86" r="28" fill="#7650D8" fill-opacity="0.12" stroke="#7650D8" stroke-width="2"/>
+  <path d="M300 68L306 80L319 82L309.5 91L312 104L300 98L288 104L290.5 91L281 82L294 80L300 68Z" fill="#D9A441"/>
+  <text x="300" y="144" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#123B70" letter-spacing="2">CERTIFICATE OF EXCELLENCE</text>
+  <text x="300" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7650D8" letter-spacing="3">INTERNATIONAL LEVEL RECOGNITION</text>
+  <line x1="140" y1="194" x2="460" y2="194" stroke="#D9A441" stroke-width="1.5"/>
+  <text x="300" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#334155">Presented to Evergreen International College</text>
+  <text x="300" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#64748B">For Outstanding Global Academic &amp; STEM Distinction</text>
+  <line x1="110" y1="322" x2="240" y2="322" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="175" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#64748B">International Jury</text>
+  <circle cx="300" cy="316" r="26" fill="#D9A441" fill-opacity="0.2" stroke="#D9A441" stroke-width="2"/>
+  <text x="300" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#123B70">GOLD</text>
+  <line x1="360" y1="322" x2="490" y2="322" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="425" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#64748B">EIC Directorate</text>
+</svg>

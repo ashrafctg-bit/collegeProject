@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <rect width="600" height="420" rx="12" fill="#FFFDF7"/>
+  <rect x="16" y="16" width="568" height="388" rx="8" stroke="#D97706" stroke-width="4"/>
+  <rect x="28" y="28" width="544" height="364" rx="4" stroke="#123B70" stroke-width="1.5"/>
+  <circle cx="300" cy="86" r="28" fill="#D97706" fill-opacity="0.12" stroke="#D97706" stroke-width="2"/>
+  <path d="M300 68L306 80L319 82L309.5 91L312 104L300 98L288 104L290.5 91L281 82L294 80L300 68Z" fill="#D97706"/>
+  <text x="300" y="144" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#92400E" letter-spacing="2">DISTRICT LEVEL RECOGNITION</text>
+  <text x="300" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#D97706" letter-spacing="3">DISTRICT EDUCATION OFFICE</text>
+  <line x1="140" y1="194" x2="460" y2="194" stroke="#123B70" stroke-width="1.5"/>
+  <text x="300" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#334155">Evergreen International College</text>
+  <text x="300" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#64748B">District Champion — Co-Curricular &amp; Literary Fair</text>
+  <circle cx="300" cy="316" r="24" fill="#123B70" fill-opacity="0.1" stroke="#123B70" stroke-width="2"/>
+  <text x="300" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#123B70">1ST</text>
+</svg>
